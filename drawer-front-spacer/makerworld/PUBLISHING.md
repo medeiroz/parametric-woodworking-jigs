@@ -36,9 +36,9 @@ Os STL usam vão de 3 mm e folga de 0,35. O padrão do arquivo tem vão de 4 mm.
 
 Mudou no arquivo: folga padrão de 0,30 para 0,35 mm e gravação de 1,2 para 0,6 mm.
 As fotos reais atuais são de impressões anteriores a essa mudança.
-Depois desse envio a gravação passou para 0,9 mm: o `.scad` do anúncio ainda tem 0,6.
+Depois desse envio a gravação passou para 0,9 mm, por enquanto só no GitHub: o `.scad` do
+anúncio segue com 0,6. A mudança é pequena demais para gerar uma nova versão.
 
-- [ ] Reenviar o `.scad` com a gravação de 0,9 mm.
 - [ ] Imprimir uma peça nova e conferir encaixe e gravação de 0,9 mm.
 - [x] Enviar o `.scad` novo ao anúncio (2026-11-30; o antigo foi excluído).
 - [x] Descrição: folga 0,35 e três renders (`in_use`, `front_gap`, `presets`), entre
