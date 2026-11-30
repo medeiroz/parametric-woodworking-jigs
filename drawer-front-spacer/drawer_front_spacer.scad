@@ -14,7 +14,7 @@ front_gap = 4; // [1:0.1:20]
 
 /* [Advanced] */
 // Total clearance added to the board thickness (channel = board + clearance)
-clearance = 0.30; // [0:0.05:2]
+clearance = 0.35; // [0:0.05:2]
 // Length of each arm, measured from the divider
 arm_length = 20; // [8:0.5:80]
 // Height of the side piece, including the base
@@ -29,7 +29,7 @@ base_thickness = 3; // [0.8:0.1:10]
 /* [Hidden] */
 // Fixed values (not shown in the Customizer)
 part_spacing = 20; // distance between parts when generating the full set
-text_depth = 1.2;
+text_depth = 0.6;
 letter_height = 4;
 text_font = "Liberation Sans:style=Bold"; // bold sans-serif: easy to print and read
 text_margin = 1; // minimum distance from the text to the top/bottom edges

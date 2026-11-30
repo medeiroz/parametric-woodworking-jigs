@@ -21,6 +21,10 @@ engraving follows the values you choose.
 
 ![Side and center pieces](makerworld/images/pieces.png)
 
+![Spacers holding two drawer fronts apart](makerworld/images/in_use.png)
+
+The last image is a render: the drawer fronts are only illustrative.
+
 ## Usage
 
 Open `drawer_front_spacer.scad` in OpenSCAD, adjust the values in
@@ -37,6 +41,8 @@ openscad -o spacers.stl --export-format binstl \
 The file also targets MakerWorld's Parametric Model Maker: upload the `.scad` to
 get the *Customize* button on the listing.
 
+![Pieces for boards from 14 to 22 mm](makerworld/images/presets.png)
+
 ## Parameters
 
 | Parameter | Default | Description |
@@ -44,12 +50,14 @@ get the *Customize* button on the listing.
 | `part` | `"all"` | `all` (2 side + 1 center), `side` or `center` |
 | `board_thickness` | 18 | nominal board thickness |
 | `front_gap` | 4 | gap between drawer fronts |
-| `clearance` | 0.30 | total clearance added to the board thickness |
+| `clearance` | 0.35 | total clearance added to the board thickness |
 | `arm_length` | 20 | length of each arm, measured from the divider |
 | `side_height` | 20 | height of the side piece, including the base |
 | `center_height` | 40 | height of the center piece |
 | `wall_thickness` | 3.65 | thickness of each wall |
 | `base_thickness` | 3 | base thickness of the side piece |
+
+![Center piece seen from above with gaps of 3, 4 and 6 mm](makerworld/images/front_gap.png)
 
 ## Listing images
 
@@ -58,6 +66,9 @@ tools/promo.sh
 ```
 
 Requires `openscad` (manifold backend) and ImageMagick (`magick`).
+
+To add photos of the printed parts, copy the originals into `photos/raw/` and run
+`tools/clean_photos.sh`, which writes resized copies without metadata into `photos/`.
 
 ## Credits
 
