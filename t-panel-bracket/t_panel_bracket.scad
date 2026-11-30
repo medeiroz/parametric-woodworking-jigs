@@ -5,7 +5,7 @@
 //
 // Assembly: put the pin in the front slot, flat face towards the panel, and drive a
 // 3.5 x 25 mm countersunk screw through the countersunk side into the other side.
-// Press a metal tube (5 mm outside, 3 mm inside) into the guide hole.
+// Press a metal tube (5 mm outside, 3 mm inside) into every guide hole.
 // All dimensions in mm.
 
 /* [Main] */
@@ -13,19 +13,23 @@
 part = "all"; // [all:Full set - bracket + pin, bracket:Bracket, pin:Drill guide pin]
 // Thickness of both panels
 board_thickness = 18; // [8:0.1:30]
+// Length of the three legs, measured from the guide hole
+leg_length = 50; // [40:1:200]
+// Number of drill holes in the pin
+guide_holes = 3; // [1:1:8]
+// Distance between drill holes
+hole_spacing = 12; // [8:0.5:64]
 
 /* [Advanced] */
 // Total clearance added to the board thickness (channel = board + clearance)
-clearance = 0.40; // [0:0.05:2]
-// Drill guide hole in the pin (outside diameter of the metal tube, plus fit)
+clearance = 0.35; // [0:0.05:2]
+// Drill guide holes in the pin (outside diameter of the metal tube, plus fit)
 guide_hole_diameter = 5.2; // [2:0.1:8]
 // Hinge screw holes in the bracket and in the pin
 screw_hole_diameter = 3; // [2:0.1:4]
 
 /* [Hidden] */
 // Bracket
-through_length = 80;    // channel for the outer panel
-stem_length = 34;       // shelf channel, measured from the outer panel channel
 wall = 4;
 base = 3;
 wall_height = 20;       // above the base
@@ -37,11 +41,12 @@ window_stem_reach = 10.8; // how far the window goes under the shelf
 // Pin and hinge (the same for every board thickness, so pins are interchangeable)
 pin_width = 13.6;
 pin_thickness = 8;
-pin_length = 30;
+pin_tip_length = 10;    // from the last guide hole to the end of the pin
 pin_side_gap = 0.4;     // between the pin and each lug
 pin_chamfer = 1.5;
-hinge_to_guide = 16;    // hinge axis to guide hole axis
+hinge_to_guide = 16;    // hinge axis to the first guide hole axis
 hinge_above_wall = 5;
+hole_wall = 2.8;        // minimum material between two guide holes
 
 // Front boss that carries the hinge
 boss_half_width = 14.2;
@@ -52,7 +57,7 @@ screw_head_diameter = 7;
 pilot_depth = 4;
 
 // Label
-text_depth = 1.2;
+text_depth = 0.6;
 letter_height = 4.5;
 text_margin = 1;
 text_center_z = 11;
@@ -64,19 +69,34 @@ eps = 0.01;
 
 // Derived
 channel = board_thickness + clearance;
+through_length = 2 * leg_length;        // channel for the outer panel
+stem_length = leg_length - channel / 2; // shelf channel, from the outer panel channel
 wall_top = base + wall_height;
 boss_top = wall_top + boss_height;
 slot_half_width = pin_width / 2 + pin_side_gap;
 hinge_y = -pin_thickness / 2;
 hinge_z = wall_top + hinge_above_wall;
 sink_depth = (screw_head_diameter - screw_hole_diameter) / 2; // 90 degree countersink
+pin_length = pin_thickness / 2 + hinge_to_guide
+             + (guide_holes - 1) * hole_spacing + pin_tip_length;
 
 assert(board_thickness >= 8 && board_thickness <= 30,
        "board_thickness must be between 8 and 30 mm");
+assert(leg_length >= 40 && leg_length <= 200,
+       "leg_length must be between 40 and 200 mm");
+assert(guide_holes >= 1 && guide_holes <= 8 && guide_holes == floor(guide_holes),
+       "guide_holes must be a whole number from 1 to 8");
+assert(guide_holes == 1 || hole_spacing >= guide_hole_diameter + hole_wall - eps,
+       str("hole_spacing must be at least ", guide_hole_diameter + hole_wall, " mm"));
 
 echo(str("Channel width: ", channel, " mm"));
-echo(str("Guide hole: ", hinge_z + hinge_to_guide - base,
+echo(str("Guide holes: ",
+         [for (i = [0 : guide_holes - 1])
+             hinge_z + hinge_to_guide + i * hole_spacing - base],
          " mm from the panel edge, centred on the shelf"));
+echo(str("Pin length: ", pin_length, " mm"));
+echo(str("Bracket size: ", through_length, " x ",
+         pin_thickness + channel / 2 + leg_length, " mm"));
 
 // ---------- 2D helpers ----------
 
@@ -271,9 +291,10 @@ module pin() {
             }
         }
 
-        // drill guide
-        translate([0, axis + hinge_to_guide, -eps])
-            cylinder(d = guide_hole_diameter, h = pin_thickness + 2 * eps);
+        // drill guides, in line along the joint
+        for (i = [0 : guide_holes - 1])
+            translate([0, axis + hinge_to_guide + i * hole_spacing, -eps])
+                cylinder(d = guide_hole_diameter, h = pin_thickness + 2 * eps);
         // hinge
         translate([-pin_width / 2 - eps, axis, axis])
             rotate([0, 90, 0])
