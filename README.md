@@ -8,6 +8,7 @@ All dimensions in millimetres.
 | Project | Description |
 |---|---|
 | [Drawer front spacer](drawer-front-spacer/) | Keeps an even gap between stacked drawer fronts while you install them. |
+| [T panel bracket](t-panel-bracket/) | Holds a shelf against the middle of a panel in a T joint and guides the drill into the shelf edge. |
 
 ## Layout
 
