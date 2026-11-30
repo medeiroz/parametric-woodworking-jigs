@@ -24,7 +24,8 @@ module in_use() rotate([0, -90, 0]) {
         translate([x, -t / 2, base + 0.05])
             cube([75, t, front_width - 2 * base - 0.1]);
     piece("side");
-    translate([0, 0, front_width]) mirror([0, 0, 1]) piece("side");
+    // the same part, turned around the vertical axis (never mirrored: it is one STL)
+    translate([0, 0, front_width]) rotate([180, 0, 0]) piece("side");
     translate([0, 0, (front_width - center_height) / 2]) piece("center");
 }
 
