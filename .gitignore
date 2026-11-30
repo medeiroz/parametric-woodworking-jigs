@@ -6,6 +6,9 @@
 *.csg
 *.bak
 
+# photo originals (they carry GPS data)
+**/photos/raw/
+
 # local notes and drafts
 **/makerworld/PUBLISHING.md
 previa_separadores.png
