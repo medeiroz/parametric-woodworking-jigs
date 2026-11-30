@@ -57,7 +57,7 @@ screw_head_diameter = 7;
 pilot_depth = 4;
 
 // Label
-text_depth = 0.6;
+text_depth = 0.9;
 letter_height = 4.5;
 text_margin = 1;
 text_center_z = 11;

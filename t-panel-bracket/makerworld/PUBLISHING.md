@@ -54,7 +54,7 @@ O formulário exige ao menos 3 fotos reais.
 
 ## Checklist
 
-- [ ] Imprimir e testar: encaixe na chapa, gravação de 0,6 mm legível, firmeza da
+- [ ] Imprimir e testar: encaixe na chapa, gravação de 0,9 mm legível, firmeza da
       dobradiça e precisão dos três furos.
 - [ ] Tirar e limpar as fotos reais.
 - [ ] Enviar o `.scad` a um rascunho e testar no Parametric Model Maker: `part` all/bracket/pin, espessuras 14, 18 e 22, `leg_length` 100, pino de 1 e 8 furos.

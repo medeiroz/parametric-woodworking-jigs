@@ -29,7 +29,7 @@ base_thickness = 3; // [0.8:0.1:10]
 /* [Hidden] */
 // Fixed values (not shown in the Customizer)
 part_spacing = 20; // distance between parts when generating the full set
-text_depth = 0.6;
+text_depth = 0.9;
 letter_height = 4;
 text_font = "Liberation Sans:style=Bold"; // bold sans-serif: easy to print and read
 text_margin = 1; // minimum distance from the text to the top/bottom edges
