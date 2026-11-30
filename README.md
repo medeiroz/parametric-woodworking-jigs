@@ -1,4 +1,4 @@
-# marcenaria-3d
+# Parametric woodworking jigs
 
 Parametric 3D printable jigs and tools for woodworking, written in OpenSCAD.
 All dimensions in millimetres.
