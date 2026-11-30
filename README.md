@@ -5,10 +5,11 @@ All dimensions in millimetres.
 
 ## Projects
 
-| Project | Description |
-|---|---|
-| [Drawer front spacer](drawer-front-spacer/) | Keeps an even gap between stacked drawer fronts while you install them. |
-| [T panel bracket](t-panel-bracket/) | Holds a shelf against the middle of a panel in a T joint and guides the drill into the shelf edge. |
+| | Project | Description |
+|---|---|---|
+| <a href="drawer-front-spacer/"><img src="drawer-front-spacer/photos/cover.jpg" alt="Drawer front spacer" width="240"></a> | [Drawer front spacer](drawer-front-spacer/) | Keeps an even gap between stacked drawer fronts while you install them. |
+| <a href="t-panel-bracket/"><img src="t-panel-bracket/makerworld/images/cover_4x3.png" alt="T panel bracket" width="240"></a> | [T panel bracket](t-panel-bracket/) | Holds a shelf against the middle of a panel in a T joint and guides the drill into the shelf edge, with 1 to 8 holes per pin. |
+| <a href="corner-panel-bracket/"><img src="corner-panel-bracket/makerworld/images/cover_4x3.png" alt="Corner panel bracket" width="240"></a> | [Corner panel bracket](corner-panel-bracket/) | Holds two panels in a corner (L) joint and guides the drill through one panel into the edge of the other, with 1 to 8 holes per pin. |
 
 ## Layout
 

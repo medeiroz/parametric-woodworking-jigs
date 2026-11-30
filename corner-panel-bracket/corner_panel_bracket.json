@@ -1,0 +1,104 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "14 mm": {
+            "board_thickness": "14",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "15 mm": {
+            "board_thickness": "15",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "16 mm": {
+            "board_thickness": "16",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "17 mm": {
+            "board_thickness": "17",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "18 mm": {
+            "board_thickness": "18",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "19 mm": {
+            "board_thickness": "19",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "20 mm": {
+            "board_thickness": "20",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "21 mm": {
+            "board_thickness": "21",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        },
+        "22 mm": {
+            "board_thickness": "22",
+            "clearance": "0.35",
+            "guide_hole_diameter": "5.2",
+            "guide_holes": "3",
+            "hole_spacing": "12",
+            "leg_length": "50",
+            "part": "all",
+            "screw_hole_diameter": "3",
+            "side": "both"
+        }
+    }
+}
