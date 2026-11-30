@@ -20,7 +20,7 @@ project-name/
 ├── README.md
 ├── project_name.scad
 ├── project_name.json   # Customizer presets (optional, same name as the .scad)
-├── stl/                # exports, ignored by git
+├── stl/                # STL exports (optional)
 ├── photos/             # optional
 ├── makerworld/         # listing images and notes (optional)
 └── tools/              # project scripts (optional)
