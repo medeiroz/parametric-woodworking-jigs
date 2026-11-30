@@ -1,0 +1,27 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Novo conjunto 1": {
+            "arm_length": "20",
+            "base_thickness": "3",
+            "board_thickness": "18",
+            "center_height": "40",
+            "clearance": "0.29999999999999999",
+            "front_gap": "3",
+            "part": "all",
+            "side_height": "20",
+            "wall_thickness": "3.6499999999999999"
+        },
+        "Novo conjunto 2": {
+            "arm_length": "20",
+            "base_thickness": "3",
+            "board_thickness": "15",
+            "center_height": "40",
+            "clearance": "0.40000000000000002",
+            "front_gap": "3",
+            "part": "all",
+            "side_height": "20",
+            "wall_thickness": "3.6499999999999999"
+        }
+    }
+}

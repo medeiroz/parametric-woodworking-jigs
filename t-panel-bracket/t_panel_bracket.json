@@ -1,0 +1,47 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "14 mm": {
+            "board_thickness": "14",
+            "clearance": "0.4",
+            "guide_hole_diameter": "5.2",
+            "part": "all",
+            "screw_hole_diameter": "3"
+        },
+        "15 mm": {
+            "board_thickness": "15",
+            "clearance": "0.4",
+            "guide_hole_diameter": "5.2",
+            "part": "all",
+            "screw_hole_diameter": "3"
+        },
+        "16 mm": {
+            "board_thickness": "16",
+            "clearance": "0.4",
+            "guide_hole_diameter": "5.2",
+            "part": "all",
+            "screw_hole_diameter": "3"
+        },
+        "19 mm": {
+            "board_thickness": "19",
+            "clearance": "0.4",
+            "guide_hole_diameter": "5.2",
+            "part": "all",
+            "screw_hole_diameter": "3"
+        },
+        "22 mm": {
+            "board_thickness": "22",
+            "clearance": "0.4",
+            "guide_hole_diameter": "5.2",
+            "part": "all",
+            "screw_hole_diameter": "3"
+        },
+        "Novo conjunto 1": {
+            "board_thickness": "15",
+            "clearance": "0.40000000000000002",
+            "guide_hole_diameter": "5.2000000000000002",
+            "part": "all",
+            "screw_hole_diameter": "3"
+        }
+    }
+}
