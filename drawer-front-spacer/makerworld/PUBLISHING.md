@@ -58,8 +58,7 @@ As fotos reais atuais são de impressões anteriores a essa mudança.
 - [x] Capas e fotos reais. Metadados removidos de `../photos/`; fotos novas vêm com GPS e precisam ser limpas.
 - [x] Licença no MakerWorld: Creative Commons Attribution (CC BY).
 - [ ] Revisar o texto publicado, principalmente "How to use" e as sugestões de impressão.
-- [x] Publicar: enviado em 2026-11-27 09:27, status "Verificando" em
-      https://makerworld.com/pt/@medeiroz/verifying
+- [x] Publicar: enviado em 2026-11-27 09:27, status "Verificando".
 - [x] Aprovado e no ar em 2026-11-27, com o botão *Customize*:
       https://makerworld.com/en/models/3695410-customizable-drawer-front-spacer-jig
 - [ ] Conferir o download de STL.
