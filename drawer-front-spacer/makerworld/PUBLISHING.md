@@ -1,7 +1,5 @@
 # Publicação no MakerWorld
 
-Baseado nas anotações de `../../../ring-generator/README.md` (seção MakerWorld).
-
 ## Arquivos
 
 | arquivo | uso |
@@ -50,9 +48,6 @@ As fotos reais atuais são de impressões anteriores a essa mudança.
 
 ## Checklist
 
-Rascunho no MakerWorld: https://makerworld.com/pt/my/models/drafts/10800523/edit
-(salvo em 2026-11-27).
-
 - [x] Imprimir o jogo (fotos em `../photos/`, geradas com `front_gap = 3`).
 - [ ] Testar o encaixe na chapa (ajustar `clearance` se preciso).
 - [x] Enviar o `.scad` ao rascunho.
@@ -79,8 +74,8 @@ caracteres). Categoria: Ferramentas manuais.
 - Geometria no nível principal, uma mesa.
 - Arquivo único, sem bibliotecas externas.
 - Poucos parâmetros no grupo principal; o restante em *Advanced*.
-- Só recursos básicos do OpenSCAD. As anotações do ring-generator indicam que o PMM
-  rodava a versão 2021; este arquivo foi testado localmente apenas na 2026.10.11.
+- Só recursos básicos do OpenSCAD. O PMM pode rodar a versão 2021; este arquivo foi
+  testado localmente apenas na 2026.10.11.
 
 ## Texto da publicação
 
@@ -129,6 +124,11 @@ orientation provided.
 
 drawer, drawer front, spacer, jig, woodworking, cabinet, furniture assembly,
 installation tool, customizable, parametric, openscad
+
+### Source code
+
+OpenSCAD source, presets and STL files on GitHub:
+https://github.com/medeiroz/parametric-woodworking-jigs
 
 ### Credits
 
