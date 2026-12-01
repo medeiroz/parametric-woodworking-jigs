@@ -6,3 +6,7 @@
 
 # photo originals (they carry GPS data)
 **/photos/raw/
+
+# inbox for new originals: the folder is kept, everything dropped in it is ignored
+photos-raw/*
+!photos-raw/.gitkeep
