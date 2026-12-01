@@ -117,10 +117,8 @@ The pin is `30 + (guide_holes - 1) * hole_spacing` mm long: 54 mm by default and
 114 mm with 8 holes at 12 mm. Check that it fits your printer (OpenSCAD prints the
 length in the console).
 
-The T panel bracket makes a similar pin: equal `guide_holes` and `hole_spacing` give
-the same size. The hinge hole is bigger here (4.5 mm, for the 4 mm screw), so a pin
-from this bracket also fits the T bracket, but a T pin needs its hinge hole drilled
-out to 4.5 mm to fit this one.
+The T panel bracket makes the same pin: equal `guide_holes` and `hole_spacing` give
+identical pins, and any of them fits either bracket.
 
 ![Pins with 1, 3, 5 and 8 holes](makerworld/images/pin_options.png)
 

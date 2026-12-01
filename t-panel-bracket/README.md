@@ -32,7 +32,8 @@ Both panels must have the same thickness.
 
 You also need:
 
-- one 3.5 x 25 mm countersunk screw, used as the hinge axis
+- one 4 x 25 mm countersunk screw, used as the hinge axis (a 4 x 30 mm screw also fits:
+  its tip ends in solid plastic)
 - one metal tube per guide hole, 5 mm outside and 3 mm inside, used as the drill
   bushing
 
@@ -76,7 +77,8 @@ a 256 mm print bed; OpenSCAD prints the size in the console.
 | `hole_spacing` | 12 | distance between holes, at least `guide_hole_diameter` + 2.8 |
 | `clearance` | 0.35 | total clearance added to the board thickness |
 | `guide_hole_diameter` | 5.2 | drill guide holes in the pin (tube outside diameter plus fit) |
-| `screw_hole_diameter` | 3 | hinge screw holes in the bracket and in the pin |
+| `screw_hole_diameter` | 4.5 | hinge screw holes in the bracket and in the pin (screw diameter plus clearance) |
+| `pilot_hole_diameter` | 3.4 | blind pilot hole where the screw cuts its thread |
 
 With the default pin (3 holes, 12 mm apart) the holes are 41, 53 and 65 mm from
 the panel edge. Drill through the middle hole for one screw, or through the first and

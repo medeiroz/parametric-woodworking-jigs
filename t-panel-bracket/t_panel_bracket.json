@@ -9,7 +9,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "15 mm": {
             "board_thickness": "15",
@@ -19,7 +20,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "16 mm": {
             "board_thickness": "16",
@@ -29,7 +31,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "17 mm": {
             "board_thickness": "17",
@@ -39,7 +42,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "18 mm": {
             "board_thickness": "18",
@@ -49,7 +53,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "19 mm": {
             "board_thickness": "19",
@@ -59,7 +64,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "20 mm": {
             "board_thickness": "20",
@@ -69,7 +75,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "21 mm": {
             "board_thickness": "21",
@@ -79,7 +86,8 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "22 mm": {
             "board_thickness": "22",
@@ -89,14 +97,16 @@
             "hole_spacing": "12",
             "leg_length": "50",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         },
         "Novo conjunto 1": {
             "board_thickness": "15",
             "clearance": "0.35",
             "guide_hole_diameter": "5.2000000000000002",
             "part": "all",
-            "screw_hole_diameter": "3"
+            "pilot_hole_diameter": "3.4",
+            "screw_hole_diameter": "4.5"
         }
     }
 }

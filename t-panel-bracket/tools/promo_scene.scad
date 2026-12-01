@@ -38,9 +38,9 @@ module swung() translate([0, -4, 28]) rotate([90, 0, 0]) translate([0, 4, -28])
 module screw() color(steel) translate([head_end - 25, -4, 28]) rotate([0, 90, 0])
     difference() {
         union() {
-            cylinder(d1 = 0.2, d2 = 3.5, h = 3.5);
-            translate([0, 0, 3.5]) cylinder(d = 3.5, h = 25 - 3.5 - 1.75);
-            translate([0, 0, 25 - 1.75]) cylinder(d1 = 3.5, d2 = 6.9, h = 1.76);
+            cylinder(d1 = 0.2, d2 = 4, h = 3.5);
+            translate([0, 0, 3.5]) cylinder(d = 4, h = 25 - 3.5 - 1.75);
+            translate([0, 0, 25 - 1.75]) cylinder(d1 = 4, d2 = 7.4, h = 1.76);
         }
         for (a = [0, 90]) rotate([0, 0, a]) translate([-2, -0.45, 24]) cube([4, 0.9, 2]);
     }

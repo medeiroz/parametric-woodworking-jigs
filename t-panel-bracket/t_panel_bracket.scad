@@ -4,7 +4,9 @@
 // Dimensions follow Giovanni's "T-panel assembly bracket" (MakerWorld 3302665).
 //
 // Assembly: put the pin in the front slot, flat face towards the panel, and drive a
-// 3.5 x 25 mm countersunk screw through the countersunk side into the other side.
+// 4 x 25 mm countersunk screw through the countersunk side into the other side. The
+// screw turns freely in the pin and in the bracket and only cuts its thread in the
+// small pilot hole at the end.
 // Press a metal tube (5 mm outside, 3 mm inside) into every guide hole.
 // All dimensions in mm.
 
@@ -25,8 +27,10 @@ hole_spacing = 12; // [8:0.5:64]
 clearance = 0.35; // [0:0.05:2]
 // Drill guide holes in the pin (outside diameter of the metal tube, plus fit)
 guide_hole_diameter = 5.2; // [2:0.1:8]
-// Hinge screw holes in the bracket and in the pin
-screw_hole_diameter = 3; // [2:0.1:4]
+// Hinge screw holes in the bracket and in the pin (screw diameter plus clearance, so it turns freely)
+screw_hole_diameter = 4.5; // [3:0.1:6]
+// Blind pilot hole where the screw cuts its thread (a little under the screw diameter)
+pilot_hole_diameter = 3.4; // [2:0.1:5]
 
 /* [Hidden] */
 // Bracket
@@ -84,6 +88,8 @@ assert(board_thickness >= 8 && board_thickness <= 30,
        "board_thickness must be between 8 and 30 mm");
 assert(leg_length >= 40 && leg_length <= 200,
        "leg_length must be between 40 and 200 mm");
+assert(screw_hole_diameter > pilot_hole_diameter,
+       "screw_hole_diameter must be larger than pilot_hole_diameter");
 assert(guide_holes >= 1 && guide_holes <= 8 && guide_holes == floor(guide_holes),
        "guide_holes must be a whole number from 1 to 8");
 assert(guide_holes == 1 || hole_spacing >= guide_hole_diameter + hole_wall - eps,
@@ -179,7 +185,7 @@ module screw_holes() {
     // blind pilot: the screw cuts its thread here
     translate([-slot_half_width - pilot_depth, hinge_y, hinge_z])
         rotate([0, 90, 0])
-            cylinder(d = screw_hole_diameter, h = pilot_depth + eps);
+            cylinder(d = pilot_hole_diameter, h = pilot_depth + eps);
 
     // through hole and countersink on the screw head side
     translate([slot_half_width - eps, hinge_y, hinge_z])
