@@ -8,8 +8,9 @@ enviado ao MakerWorld.
 | arquivo | uso |
 |---|---|
 | `../t_panel_bracket.scad` | enviar ao Parametric Model Maker (gera o botão *Customize*) |
-| `images/cover_4x3.png` | capa na web (trocar por foto real quando houver) |
-| `images/cover_3x4.png` | capa no app |
+| `../photos/cover.jpg` | capa na web (foto real, 4:3) |
+| `../photos/4B0B61F9-C220-45B8-A174-96B350C01870_1_105_c.jpg` | capa no app (foto real, 3:4) |
+| `images/cover_4x3.png`, `images/cover_3x4.png` | capas em render, de reserva |
 | `images/in_use.png` | galeria: em uso, com as chapas e a broca |
 | `images/exploded.png` | galeria: parafusos, tubos e pino |
 | `images/detail.png` | galeria: dobradiça e gravação |
@@ -41,22 +42,41 @@ Cada STL traz o conjunto completo com o padrão do arquivo (`clearance` 0,35, pe
 
 ## Fotos reais
 
-Copiar os originais para `../photos/raw/` (fora do git) e rodar
-`tools/clean_photos.sh`: ele gera cópias em `../photos/` sem GPS nem outros metadados.
-Para enviar maiores ao MakerWorld: `MAX=2048 tools/clean_photos.sh`.
-O formulário exige ao menos 3 fotos reais.
+O formulário exige ao menos 3 fotos reais. Enviar nesta ordem (já sem metadados):
 
-1. Conjunto impresso na mesa, suporte e pino (candidata a capa).
-2. Em uso numa junta em T de chapas reais, com a broca num furo.
-3. Close: gravação, parafuso da dobradiça e tubos.
-4. Pino levantado e deitado.
-5. Resultado: a junta furada ou parafusada.
+| # | Arquivo em `../photos/` | O que mostra |
+|---|---|---|
+| 1 | `cover.jpg` | conjunto na mesa: gravação, orelha da dobradiça e pino |
+| 2 | `4B0B61F9-C220-45B8-A174-96B350C01870_1_105_c.jpg` | frente com a gravação "15 MM" e o pino de 3 furos |
+| 3 | `2EE4467C-04D9-4895-BB58-0D386CE93238_1_105_c.jpg` | três quartos, de cima |
+| 4 | `30A91DAE-D8C2-4F1F-AD20-913D064FC09C_1_105_c.jpg` | de cima: canais em T, janela e pino |
+| 5 | `C7AF4C3B-DBA8-4383-90BB-F65DED3245C7_1_105_c.jpg` | de perto: furo da dobradiça e pino |
+
+`4CCC1930-…jpg` é a mesma imagem de `cover.jpg`: enviar só uma das duas.
+
+Não usar no anúncio `FD6DAA9C-…`, `7EF9F3AA-…`, `195C9FFB-…` e `D15CD578-…`: são
+da primeira versão (pino de 1 furo, pernas e folga diferentes, gravação de 1,2 mm).
+
+As peças fotografadas são de 15 mm (renders e texto usam 18) e foram impressas antes
+de a gravação passar para 0,9 mm.
+
+Ainda faltam:
+
+- em uso numa junta em T de chapas reais, com a broca num furo;
+- parafuso da dobradiça e tubos montados, com o pino levantado;
+- resultado: a junta furada ou parafusada.
+
+Para fotos novas: copiar os originais para `../photos/raw/` (fora do git) e rodar
+`tools/clean_photos.sh`. As atuais têm 1024 px no lado maior; para cópias maiores,
+partir dos originais em tamanho cheio e usar `MAX=2048 tools/clean_photos.sh`.
 
 ## Checklist
 
-- [ ] Imprimir e testar: encaixe na chapa, gravação de 0,9 mm legível, firmeza da
-      dobradiça e precisão dos três furos.
-- [ ] Tirar e limpar as fotos reais.
+- [x] Imprimir (15 mm, pino de 3 furos).
+- [ ] Testar: encaixe na chapa, gravação de 0,9 mm legível, firmeza da dobradiça e
+      precisão dos três furos.
+- [x] Tirar e limpar as fotos reais do conjunto na mesa.
+- [ ] Tirar as fotos que faltam (opcional para enviar).
 - [ ] Enviar o `.scad` a um rascunho e testar no Parametric Model Maker: `part` all/bracket/pin, espessuras 14, 18 e 22, `leg_length` 100, pino de 1 e 8 furos.
       O PMM pode rodar um OpenSCAD antigo; o arquivo foi testado só na 2026.10.11.
 - [ ] Perfil de impressão: ver o que o formulário exige. Se pedir um 3MF, salvar o
@@ -123,6 +143,11 @@ orientation provided.
 ### Tags
 
 T joint, shelf, jig, drill guide, cabinet, furniture assembly, woodworking, MDF, assembly bracket, customizable, parametric, openscad
+
+### Source code
+
+OpenSCAD source, presets and STL files on GitHub:
+https://github.com/medeiroz/parametric-woodworking-jigs
 
 ### Credits
 

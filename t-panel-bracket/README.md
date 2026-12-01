@@ -5,9 +5,12 @@ OpenSCAD. This temporary jig holds one panel (a shelf) against the middle of
 another panel and guides the drill through the outer panel into the shelf edge.
 Single self-contained file, no external libraries. All dimensions in millimetres.
 
+![Printed T bracket and its 3-hole pin, for 15 mm boards](photos/cover.jpg)
+
 ![T bracket holding a shelf against a panel, with the drill going through the raised pin](makerworld/images/in_use.png)
 
-The images are renders: boards, screws, tubes and the drill bit are only illustrative.
+The first image is a photo of a 15 mm print. The others are renders: boards, screws,
+tubes and the drill bit are only illustrative.
 
 ## Pieces
 

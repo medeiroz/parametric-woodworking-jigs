@@ -6,9 +6,12 @@ through one panel into the edge of the other. It is the corner version of the
 [T panel bracket](../t-panel-bracket/).
 Single self-contained file, no external libraries. All dimensions in millimetres.
 
+![Printed corner bracket and its two 3-hole pins, for 15 mm boards](photos/cover.jpg)
+
 ![Corner bracket holding two boards, with the drill going through a raised pin](makerworld/images/in_use.png)
 
-The images are renders: boards, screws, tubes and the drill bit are only illustrative.
+The first image is a photo of a 15 mm print. The others are renders: boards, screws,
+tubes and the drill bit are only illustrative.
 
 ## Pieces
 

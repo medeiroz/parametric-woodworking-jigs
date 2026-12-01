@@ -8,8 +8,8 @@ All dimensions in millimetres.
 | | MakerWorld | Project | Description |
 |---|---|---|---|
 | <a href="drawer-front-spacer/"><img src="drawer-front-spacer/photos/cover.jpg" alt="Drawer front spacer" width="240"></a> | [Get it](https://makerworld.com/en/models/3695410-customizable-drawer-front-spacer-jig) | [Drawer front spacer](drawer-front-spacer/) | Keeps an even gap between stacked drawer fronts while you install them. |
-| <a href="t-panel-bracket/"><img src="t-panel-bracket/makerworld/images/cover_4x3.png" alt="T panel bracket" width="240"></a> | Coming soon | [T panel bracket](t-panel-bracket/) | Holds a shelf against the middle of a panel in a T joint and guides the drill into the shelf edge, with 1 to 8 holes per pin. |
-| <a href="corner-panel-bracket/"><img src="corner-panel-bracket/makerworld/images/cover_4x3.png" alt="Corner panel bracket" width="240"></a> | Coming soon | [Corner panel bracket](corner-panel-bracket/) | Holds two panels in a corner (L) joint and guides the drill through one panel into the edge of the other, with 1 to 8 holes per pin. |
+| <a href="t-panel-bracket/"><img src="t-panel-bracket/photos/cover.jpg" alt="T panel bracket" width="240"></a> | Coming soon | [T panel bracket](t-panel-bracket/) | Holds a shelf against the middle of a panel in a T joint and guides the drill into the shelf edge, with 1 to 8 holes per pin. |
+| <a href="corner-panel-bracket/"><img src="corner-panel-bracket/photos/cover.jpg" alt="Corner panel bracket" width="240"></a> | Coming soon | [Corner panel bracket](corner-panel-bracket/) | Holds two panels in a corner (L) joint and guides the drill through one panel into the edge of the other, with 1 to 8 holes per pin. |
 
 ## Layout
 
