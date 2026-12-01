@@ -50,7 +50,7 @@ With `both`, only one guide is used at a time: swing the other pin out of the wa
 
 For each guide you also need:
 
-- one 3.5 x 25 mm countersunk screw with a sharp point, used as the hinge axis
+- one 4 x 30 mm countersunk screw with a sharp point, used as the hinge axis
 - one metal tube per guide hole, 5 mm outside and 3 mm inside, used as the drill
   bushing
 
@@ -58,8 +58,14 @@ For each guide you also need:
 2. Drive the screw through the countersunk side into the other side.
 3. Press a metal tube into each guide hole.
 
-With `both`, the two screws end close to each other inside the corner. A longer or
-blunt-ended screw can touch the other one on boards from 14 to 17 mm.
+The screw turns freely in the pin and in the bracket (4.5 mm holes) and only cuts its
+thread in a 3.4 mm blind pilot hole at the corner end. The bracket is sized for the
+30 mm screw: the head side of the boss moves outwards as the screw gets longer, so
+the tip stops inside the bracket. With `both`, the two screws end close to each other
+inside the corner, with the sharp tips about 1 mm apart. A longer or blunt-ended
+screw would touch the other one, so keep to 4 x 30 mm with a sharp point. For another
+screw size, change `screw_hole_diameter` and `pilot_hole_diameter` and, in the
+`.scad` file, `screw_length`; the bracket follows it.
 
 ## Usage
 
@@ -98,7 +104,8 @@ fit your printer; OpenSCAD prints the size in the console.
 | `hole_spacing` | 12 | distance between holes, at least `guide_hole_diameter` + 2.8 |
 | `clearance` | 0.35 | total clearance added to the board thickness |
 | `guide_hole_diameter` | 5.2 | drill guide holes in the pin (tube outside diameter plus fit) |
-| `screw_hole_diameter` | 3 | hinge screw holes in the bracket and in the pin |
+| `screw_hole_diameter` | 4.5 | hinge screw holes in the bracket and in the pin (screw diameter plus clearance) |
+| `pilot_hole_diameter` | 3.4 | blind pilot hole where the screw cuts its thread |
 
 With the default pin (3 holes, 12 mm apart) the holes are 41, 53 and 65 mm from
 the panel edge. Drill through the middle hole for one screw, or through the first and
@@ -110,8 +117,10 @@ The pin is `30 + (guide_holes - 1) * hole_spacing` mm long: 54 mm by default and
 114 mm with 8 holes at 12 mm. Check that it fits your printer (OpenSCAD prints the
 length in the console).
 
-The T panel bracket makes the same pin: equal `guide_holes` and `hole_spacing` give
-identical pins, and any of them fits either bracket.
+The T panel bracket makes a similar pin: equal `guide_holes` and `hole_spacing` give
+the same size. The hinge hole is bigger here (4.5 mm, for the 4 mm screw), so a pin
+from this bracket also fits the T bracket, but a T pin needs its hinge hole drilled
+out to 4.5 mm to fit this one.
 
 ![Pins with 1, 3, 5 and 8 holes](makerworld/images/pin_options.png)
 

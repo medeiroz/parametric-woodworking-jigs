@@ -18,7 +18,11 @@ $fn = 64;
 c = t + clearance;
 gx = c / 2;                       // guide axis
 leg_end = gx + leg_length;
-head_end = gx + 14.2 + (t >= 14 ? max(0, 7.8 - gx) : 0);
+// same rule as corner_panel_bracket.scad: 4 x 30 screw, tip 3.6 mm past the slot, and
+// no closer than 1 mm to the other screw's axis where both guides fit
+screw_len = 30;
+tip_x = t >= 14 ? max(gx - 7.2 - 3.6, -3) : gx - 7.2 - 3.6;
+head_end = max(gx + 14.2, tip_x + screw_len);
 first_hole = 44;                  // height of the first guide hole in use
 board_top = 85;
 
@@ -37,14 +41,15 @@ module swung() translate([0, -4, 28]) rotate([90, 0, 0]) translate([0, 4, -28])
     upright() children();
 module other_face() mirror([1, -1, 0]) children();
 
-module screw() color(steel) translate([head_end - 25, -4, 28]) rotate([0, 90, 0])
+module screw() color(steel) translate([head_end - screw_len, -4, 28]) rotate([0, 90, 0])
     difference() {
         union() {
-            cylinder(d1 = 0.2, d2 = 3.5, h = 3.5);
-            translate([0, 0, 3.5]) cylinder(d = 3.5, h = 25 - 3.5 - 1.75);
-            translate([0, 0, 25 - 1.75]) cylinder(d1 = 3.5, d2 = 6.9, h = 1.76);
+            cylinder(d1 = 0.2, d2 = 4, h = 3.5);
+            translate([0, 0, 3.5]) cylinder(d = 4, h = screw_len - 3.5 - 1.75);
+            translate([0, 0, screw_len - 1.75]) cylinder(d1 = 4, d2 = 7.4, h = 1.76);
         }
-        for (a = [0, 90]) rotate([0, 0, a]) translate([-2, -0.45, 24]) cube([4, 0.9, 2]);
+        for (a = [0, 90]) rotate([0, 0, a])
+            translate([-2, -0.45, screw_len - 1]) cube([4, 0.9, 2]);
     }
 
 module tubes() color(brass)

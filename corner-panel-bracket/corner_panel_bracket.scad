@@ -10,8 +10,10 @@
 // lower part, with no hinge above the wall.
 //
 // Assembly: put a pin in each front slot, flat face towards the panel, and drive a
-// 3.5 x 25 mm pointed countersunk screw through the countersunk side into the other
-// side. Press a metal tube (5 mm outside, 3 mm inside) into every guide hole.
+// 4 x 30 mm pointed countersunk screw through the countersunk side into the other
+// side. The screw turns freely in the pin and in the bracket and only cuts its thread
+// in the small pilot hole at the end. Press a metal tube (5 mm outside, 3 mm inside)
+// into every guide hole.
 // All dimensions in mm.
 
 /* [Main] */
@@ -33,8 +35,10 @@ hole_spacing = 12; // [8:0.5:64]
 clearance = 0.35; // [0:0.05:2]
 // Drill guide holes in the pin (outside diameter of the metal tube, plus fit)
 guide_hole_diameter = 5.2; // [2:0.1:8]
-// Hinge screw holes in the bracket and in the pin
-screw_hole_diameter = 3; // [2:0.1:4]
+// Hinge screw holes in the bracket and in the pin (screw diameter plus clearance, so it turns freely)
+screw_hole_diameter = 4.5; // [3:0.1:6]
+// Blind pilot hole where the screw cuts its thread (a little under the screw diameter)
+pilot_hole_diameter = 3.4; // [2:0.1:5]
 
 /* [Hidden] */
 // Bracket
@@ -59,11 +63,13 @@ hole_wall = 2.8;        // minimum material between two guide holes
 boss_half_width = 14.2;
 boss_height = 10;       // above the walls
 boss_fillet = 5;
-screw_head_diameter = 7;
-screw_length = 25;
+screw_head_diameter = 7; // countersink opening: the wall of the 8 mm boss limits it
+screw_length = 30;      // under the head
 screw_tip_gap = 1;      // from a screw tip to the axis of the other screw
 both_min_thickness = 14; // thinnest board that can take two guides
-pilot_depth = 4;
+thread_engagement = 3.6; // how far the screw tip goes past the slot, into the pilot
+pilot_extra = 0.4;      // pilot hole depth beyond the screw tip
+min_engagement = 2.5;   // shortest hold accepted for the screw thread
 
 // Label
 text_depth = 0.9;
@@ -87,13 +93,20 @@ hinge_y = -pin_thickness / 2;
 hinge_z = wall_top + hinge_above_wall;
 sink_depth = (screw_head_diameter - screw_hole_diameter) / 2; // 90 degree countersink
 
-// Where two guides fit, their screws would meet inside the corner on thin boards, so
-// the screw heads move outwards by this much and the pilot holes get shorter. It also
-// applies to one-sided brackets, so "side" never changes the size.
-head_push = board_thickness >= both_min_thickness
-    ? max(0, screw_length - boss_half_width - pin_thickness / 2 + screw_tip_gap - guide_x)
-    : 0;
+// The screw tip has to stop inside the bracket, so the screw head side of the boss is
+// placed from the screw length: the tip goes thread_engagement past the slot. Where
+// two guides fit, their screws would meet inside the corner, so there the tip also
+// stops screw_tip_gap short of the other screw's axis. The heads move outwards by
+// head_push when the screw is long. It also applies to one-sided brackets, so "side"
+// never changes the size.
+slot_start = guide_x - slot_half_width; // slot edge on the corner side
+tip_wanted = slot_start - thread_engagement;
+tip_x = board_thickness >= both_min_thickness
+    ? max(tip_wanted, -pin_thickness / 2 + screw_tip_gap)
+    : tip_wanted;
+head_push = max(0, tip_x + screw_length - guide_x - boss_half_width);
 head_end = guide_x + boss_half_width + head_push; // boss face on the screw head side
+engagement = slot_start - (head_end - screw_length); // screw tip past the slot edge
 corner_end = -pin_thickness; // how far the bosses reach past the panels at the corner
 leg_end = guide_x + leg_length;
 
@@ -109,6 +122,10 @@ assert(leg_length >= 40 && leg_length <= 200,
        "leg_length must be between 40 and 200 mm");
 assert(part == "pin" || !both || board_thickness >= both_min_thickness,
        "side \"both\" needs boards of 14 mm or more: use \"right\" or \"left\"");
+assert(engagement >= min_engagement,
+       str("screw_length ", screw_length, " mm is too short for this bracket"));
+assert(screw_hole_diameter > pilot_hole_diameter,
+       "screw_hole_diameter must be larger than pilot_hole_diameter");
 assert(guide_holes >= 1 && guide_holes <= 8 && guide_holes == floor(guide_holes),
        "guide_holes must be a whole number from 1 to 8");
 assert(guide_holes == 1 || hole_spacing >= guide_hole_diameter + hole_wall - eps,
@@ -193,12 +210,12 @@ module front() {
 }
 
 module screw_holes() {
-    pilot = pilot_depth - head_push;
+    pilot = engagement + pilot_extra;
 
     // blind pilot on the corner side: the screw cuts its thread here
-    translate([guide_x - slot_half_width - pilot, hinge_y, hinge_z])
+    translate([slot_start - pilot, hinge_y, hinge_z])
         rotate([0, 90, 0])
-            cylinder(d = screw_hole_diameter, h = pilot + eps);
+            cylinder(d = pilot_hole_diameter, h = pilot + eps);
 
     // through hole and countersink on the screw head side
     translate([guide_x + slot_half_width - eps, hinge_y, hinge_z])

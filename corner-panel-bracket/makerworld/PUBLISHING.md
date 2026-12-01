@@ -115,12 +115,12 @@ through one panel into the edge of the other.
   also generate a bracket with a single guide (right or left).
 - Both panels must have the same thickness.
 
-**Note:** on boards from 14 to 17 mm, use sharp-pointed 25 mm screws: longer or
+**Note:** use sharp-pointed 4 x 30 mm screws. The bracket is sized for them; longer or
 blunt screws can touch each other inside the corner.
 
 **You also need**
 
-- 1 countersunk screw 3.5 x 25 mm with a sharp point per guide (2 for "both")
+- 1 countersunk screw 4 x 30 mm with a sharp point per guide (2 for "both")
 - 1 metal tube, 5 mm outside and 3 mm inside, 8 mm long, per guide hole (6 for "both"
   with the default 3-hole pins)
 - 3 mm drill bit
@@ -148,7 +148,8 @@ blunt screws can touch each other inside the corner.
 | Hole spacing | 12 mm | distance between holes |
 | Clearance | 0.35 mm | increase if the fit is too tight |
 | Guide hole diameter | 5.2 mm | outside diameter of the tube plus fit |
-| Screw hole diameter | 3 mm | hinge screw holes |
+| Screw hole diameter | 4.5 mm | hinge screw holes (screw diameter plus clearance) |
+| Pilot hole diameter | 3.4 mm | blind hole where the screw cuts its thread |
 
 **Suggested print settings**
 
