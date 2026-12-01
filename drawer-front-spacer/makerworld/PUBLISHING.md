@@ -48,6 +48,12 @@ anúncio segue com 0,6. A mudança é pequena demais para gerar uma nova versão
 - [ ] Atualizar capas e galeria (continuam as fotos reais anteriores).
 - [ ] Atualizar os perfis de impressão (o publicado é anterior à mudança).
 
+## Fotos em alta no anúncio
+
+Em 2026-12-01 15:21 (em "Verificando") as capas e as fotos reais foram trocadas por cópias em tamanho
+cheio, na mesma ordem: capa 4:3 recorte de `IMG_3029` (`cover.jpg`), capa 3:4 `IMG_3031.jpg`; galeria
+`IMG_3029`, `3028`, `3031`, `3030`, `3032` e `3027`.
+
 ## Checklist
 
 - [x] Imprimir o jogo (fotos em `../photos/`, geradas com `front_gap = 3`).

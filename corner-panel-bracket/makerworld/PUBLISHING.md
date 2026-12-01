@@ -1,7 +1,8 @@
 # Publicação no MakerWorld
 
-Segue o padrão de `../../drawer-front-spacer/makerworld/PUBLISHING.md`. Nada foi
-enviado ao MakerWorld.
+Segue o padrão de `../../drawer-front-spacer/makerworld/PUBLISHING.md`. Enviado ao
+MakerWorld em 2026-12-01 14:43 e aprovado no mesmo dia:
+https://makerworld.com/en/models/3725275-customizable-corner-joint-jig-with-drill-guide
 
 ## Arquivos
 
@@ -9,7 +10,7 @@ enviado ao MakerWorld.
 |---|---|
 | `../corner_panel_bracket.scad` | enviar ao Parametric Model Maker (gera o botão *Customize*) |
 | `../photos/cover.jpg` | capa na web (foto real, 4:3) |
-| `../photos/62F5E7DE-6EA3-4003-BA4E-48BAFFD772DE_1_105_c.jpg` | capa no app (foto real, 3:4) |
+| `../photos/IMG_3050.jpg` | capa no app (foto real, 3:4) |
 | `images/cover_4x3.png`, `images/cover_3x4.png` | capas em render, de reserva |
 | `images/in_use.png` | galeria: em uso, com as chapas e a broca |
 | `images/exploded.png` | galeria: parafusos, tubos e pino |
@@ -48,11 +49,11 @@ O formulário exige ao menos 3 fotos reais. Enviar nesta ordem (já sem metadado
 | # | Arquivo em `../photos/` | O que mostra |
 |---|---|---|
 | 1 | `cover.jpg` | suporte e dois pinos na mesa (recorte da foto 2) |
-| 2 | `62F5E7DE-6EA3-4003-BA4E-48BAFFD772DE_1_105_c.jpg` | três quartos: orelhas das dobradiças, gravação e pinos |
-| 3 | `AEA970BC-EFA7-4D58-9329-6C10B3322B45_1_105_c.jpg` | três quartos pelo outro lado, com os canais |
-| 4 | `038CCA57-9408-4177-839F-D397C1D51D55_1_105_c.jpg` | de cima: canais em L, janela e dois pinos |
-| 5 | `AEF0E53F-E033-41DF-B849-8568FF3C717A_1_105_c.jpg` | de lado: gravação e dobradiças |
-| 6 | `D96A9583-C6E5-4A4A-8252-F756CC5582FF_1_105_c.jpg` | close da gravação "15 MM" |
+| 2 | `IMG_3050.jpg` | três quartos: orelhas das dobradiças, gravação e pinos |
+| 3 | `IMG_3052.jpg` | três quartos pelo outro lado, com os canais |
+| 4 | `IMG_3051.jpg` | de cima: canais em L, janela e dois pinos |
+| 5 | `IMG_3049.jpg` | de lado: gravação e dobradiças |
+| 6 | `IMG_3053.jpg` | close da gravação "15 MM" |
 
 As peças fotografadas são de 15 mm (renders e texto usam 18) e foram impressas antes
 de a gravação passar para 0,9 mm.
@@ -64,8 +65,15 @@ Ainda faltam:
 - resultado: a junta furada ou parafusada.
 
 Para fotos novas: copiar os originais para `../photos/raw/` (fora do git) e rodar
-`tools/clean_photos.sh`. As atuais têm 1024 px no lado maior; para cópias maiores,
-partir dos originais em tamanho cheio e usar `MAX=2048 tools/clean_photos.sh`.
+`tools/clean_photos.sh`. As do repositório têm 2048 px no lado
+maior. Para subir ao MakerWorld em tamanho cheio, rodar `FULL=1 tools/clean_photos.sh`:
+as cópias vão para `../photos/raw/full/`, fora do git.
+
+## Fotos em alta no anúncio
+
+Em 2026-12-01 15:12 as capas e as fotos reais foram trocadas por cópias em tamanho
+cheio, na mesma ordem: capa 4:3 recorte de `IMG_3050` (`cover.jpg`), capa 3:4 `IMG_3050.jpg`; galeria
+`IMG_3050`, `3052`, `3051`, `3049` e `3053`.
 
 ## Checklist
 
@@ -74,13 +82,18 @@ partir dos originais em tamanho cheio e usar `MAX=2048 tools/clean_photos.sh`.
       precisão dos três furos.
 - [x] Tirar e limpar as fotos reais do conjunto na mesa.
 - [ ] Tirar as fotos que faltam (opcional para enviar).
-- [ ] Enviar o `.scad` a um rascunho e testar no Parametric Model Maker: `part` all/bracket/pin, `side` both/right/left, espessuras 14, 18 e 22, `leg_length` 100.
-      O PMM pode rodar um OpenSCAD antigo; o arquivo foi testado só na 2026.10.11.
-- [ ] Perfil de impressão: ver o que o formulário exige. Se pedir um 3MF, salvar o
-      projeto no Bambu Studio a partir do STL impresso.
-- [ ] Conferir o download de STL.
+- [x] Enviar o `.scad` e os 9 STL ao rascunho.
+- [x] Testar no Parametric Model Maker (2026-12-01): `part` all/bracket/pin, `side`
+      both/right/left, espessuras 14, 18 e 22, `leg_length` 50 e 100.
+- [ ] Centralizar o conjunto na mesa: o arquivo parte da origem e, pelas medidas, com
+      `side` both e pernas acima de uns 80 mm parte dos pinos sai de uma mesa de 256 mm.
+- [ ] Perfil de impressão: o envio por STL/CAD não exigiu e nenhum foi publicado.
+      Adicionar depois, com um 3MF salvo no Bambu Studio.
+- [x] Licença no MakerWorld: Creative Commons Attribution (CC BY).
+- [x] Publicar: enviado em 2026-12-01 14:43, status "Verificando".
+- [x] Aprovado e no ar em 2026-12-01, com o botão *Customize*. Link nos READMEs.
+- [ ] Testar o *Customize* pela página e o download de STL.
 - [ ] Revisar o texto e as sugestões de impressão com o resultado do teste.
-- [ ] Escolher a licença no MakerWorld.
 
 Categoria sugerida: Ferramentas manuais.
 

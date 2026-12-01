@@ -1,7 +1,8 @@
 # Publicação no MakerWorld
 
-Segue o padrão de `../../drawer-front-spacer/makerworld/PUBLISHING.md`. Nada foi
-enviado ao MakerWorld.
+Segue o padrão de `../../drawer-front-spacer/makerworld/PUBLISHING.md`. Enviado ao
+MakerWorld em 2026-12-01 14:53 e aprovado no mesmo dia:
+https://makerworld.com/en/models/3725328-customizable-t-panel-joint-jig-with-drill-guide
 
 ## Arquivos
 
@@ -9,7 +10,7 @@ enviado ao MakerWorld.
 |---|---|
 | `../t_panel_bracket.scad` | enviar ao Parametric Model Maker (gera o botão *Customize*) |
 | `../photos/cover.jpg` | capa na web (foto real, 4:3) |
-| `../photos/4B0B61F9-C220-45B8-A174-96B350C01870_1_105_c.jpg` | capa no app (foto real, 3:4) |
+| `../photos/IMG_3054.jpg` | capa no app (foto real, 3:4) |
 | `images/cover_4x3.png`, `images/cover_3x4.png` | capas em render, de reserva |
 | `images/in_use.png` | galeria: em uso, com as chapas e a broca |
 | `images/exploded.png` | galeria: parafusos, tubos e pino |
@@ -47,14 +48,14 @@ O formulário exige ao menos 3 fotos reais. Enviar nesta ordem (já sem metadado
 | # | Arquivo em `../photos/` | O que mostra |
 |---|---|---|
 | 1 | `cover.jpg` | conjunto na mesa: gravação, orelha da dobradiça e pino |
-| 2 | `4B0B61F9-C220-45B8-A174-96B350C01870_1_105_c.jpg` | frente com a gravação "15 MM" e o pino de 3 furos |
-| 3 | `2EE4467C-04D9-4895-BB58-0D386CE93238_1_105_c.jpg` | três quartos, de cima |
-| 4 | `30A91DAE-D8C2-4F1F-AD20-913D064FC09C_1_105_c.jpg` | de cima: canais em T, janela e pino |
-| 5 | `C7AF4C3B-DBA8-4383-90BB-F65DED3245C7_1_105_c.jpg` | de perto: furo da dobradiça e pino |
+| 2 | `IMG_3054.jpg` | frente com a gravação "15 MM" e o pino de 3 furos |
+| 3 | `IMG_3058.jpg` | três quartos, de cima |
+| 4 | `IMG_3055.jpg` | de cima: canais em T, janela e pino |
+| 5 | `IMG_3057.jpg` | de perto: furo da dobradiça e pino |
 
-`4CCC1930-…jpg` é a mesma imagem de `cover.jpg`: enviar só uma das duas.
+`IMG_3056.jpg` é a mesma imagem de `cover.jpg` e abre a galeria.
 
-Não usar no anúncio `FD6DAA9C-…`, `7EF9F3AA-…`, `195C9FFB-…` e `D15CD578-…`: são
+Não usar no anúncio `IMG_3044` a `IMG_3047`: são
 da primeira versão (pino de 1 furo, pernas e folga diferentes, gravação de 1,2 mm).
 
 As peças fotografadas são de 15 mm (renders e texto usam 18) e foram impressas antes
@@ -67,8 +68,15 @@ Ainda faltam:
 - resultado: a junta furada ou parafusada.
 
 Para fotos novas: copiar os originais para `../photos/raw/` (fora do git) e rodar
-`tools/clean_photos.sh`. As atuais têm 1024 px no lado maior; para cópias maiores,
-partir dos originais em tamanho cheio e usar `MAX=2048 tools/clean_photos.sh`.
+`tools/clean_photos.sh`. As do repositório têm 2048 px no lado
+maior. Para subir ao MakerWorld em tamanho cheio, rodar `FULL=1 tools/clean_photos.sh`:
+as cópias vão para `../photos/raw/full/`, fora do git.
+
+## Fotos em alta no anúncio
+
+Em 2026-12-01 15:15 as capas e as fotos reais foram trocadas por cópias em tamanho
+cheio, na mesma ordem: capa 4:3 `IMG_3056` (`cover.jpg`), capa 3:4 `IMG_3054.jpg`; galeria
+`IMG_3056`, `3054`, `3058`, `3055` e `3057`.
 
 ## Checklist
 
@@ -77,13 +85,16 @@ partir dos originais em tamanho cheio e usar `MAX=2048 tools/clean_photos.sh`.
       precisão dos três furos.
 - [x] Tirar e limpar as fotos reais do conjunto na mesa.
 - [ ] Tirar as fotos que faltam (opcional para enviar).
-- [ ] Enviar o `.scad` a um rascunho e testar no Parametric Model Maker: `part` all/bracket/pin, espessuras 14, 18 e 22, `leg_length` 100, pino de 1 e 8 furos.
-      O PMM pode rodar um OpenSCAD antigo; o arquivo foi testado só na 2026.10.11.
-- [ ] Perfil de impressão: ver o que o formulário exige. Se pedir um 3MF, salvar o
-      projeto no Bambu Studio a partir do STL impresso.
-- [ ] Conferir o download de STL.
+- [x] Enviar o `.scad` e os 9 STL ao rascunho.
+- [x] Testar no Parametric Model Maker (2026-12-01): `part` all/bracket/pin, espessuras
+      14, 18 e 22, `leg_length` 50 e 100, pino de 1, 3 e 8 furos.
+- [ ] Perfil de impressão: o envio por STL/CAD não exigiu. Adicionar depois, com um
+      3MF salvo no Bambu Studio.
+- [x] Licença no rascunho: Creative Commons Attribution (CC BY).
+- [x] Publicar: enviado em 2026-12-01 14:53, status "Verificando".
+- [x] Aprovado em 2026-12-01. Link nos READMEs.
+- [ ] Testar o *Customize* pela página e o download de STL.
 - [ ] Revisar o texto e as sugestões de impressão com o resultado do teste.
-- [ ] Escolher a licença no MakerWorld.
 
 Categoria sugerida: Ferramentas manuais.
 

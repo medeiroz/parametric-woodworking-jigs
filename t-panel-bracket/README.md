@@ -5,6 +5,9 @@ OpenSCAD. This temporary jig holds one panel (a shelf) against the middle of
 another panel and guides the drill through the outer panel into the shelf edge.
 Single self-contained file, no external libraries. All dimensions in millimetres.
 
+**[Get it on MakerWorld](https://makerworld.com/en/models/3725328-customizable-t-panel-joint-jig-with-drill-guide)**
+and use the *Customize* button to generate your own sizes in the browser.
+
 ![Printed T bracket and its 3-hole pin, for 15 mm boards](photos/cover.jpg)
 
 ![T bracket holding a shelf against a panel, with the drill going through the raised pin](makerworld/images/in_use.png)
