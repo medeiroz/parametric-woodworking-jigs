@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#444"/>
+    </marker>
+    <marker id="load" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#c0392b"/>
+    </marker>
+    <pattern id="wood" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#eadfc9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c9b894" stroke-width="1.2"/>
+    </pattern>
+    <style>
+      .t  { font-size: 13px; fill: #222; }
+      .h  { font-size: 16px; font-weight: bold; fill: #111; }
+      .d  { font-size: 13px; fill: #444; }
+      .cup { fill: #9db4c8; stroke: #2c3e50; stroke-width: 1.6; }
+      .cap { fill: #e8913a; stroke: #8a4b0f; stroke-width: 1.4; }
+      .dim { stroke: #444; stroke-width: 1; fill: none; }
+      .lead { stroke: #777; stroke-width: 1; fill: none; }
+      .halo { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="880" fill="#fff"/>
+  <text x="20" y="40" font-size="22" font-weight="bold" fill="#111">Shelf support with cap: concept sketch</text>
+  <text x="20" y="62" class="d">Sketch of the plan, not the final model. Millimetres. Example: 4 x 14 mm countersunk screw, cup height 8 mm.</text>
+
+  <!-- 1. Cross-section of the round cup -->
+  <text x="20" y="100" class="h">1 · Cross-section of the round cup</text>
+  <line x1="250" y1="270" x2="250" y2="420" stroke="#999" stroke-dasharray="8 3 2 3"/>
+  <path class="cup" d="M124,400 L124,288 L180,288 L180,309 L194,309 L218.5,333.5 L218.5,400 Z"/>
+  <path class="cup" d="M376,400 L376,288 L320,288 L320,309 L306,309 L281.5,333.5 L281.5,400 Z"/>
+  <rect class="cap" x="182" y="288" width="136" height="21"/>
+  <!-- dims -->
+  <path class="dim" d="M124,424 L124,436 M376,424 L376,436 M124,430 L376,430" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="250" y="452" class="d" text-anchor="middle">Ø18 outside</text>
+  <path class="dim" d="M180,252 L180,264 M320,252 L320,264"/>
+  <line class="dim" x1="180" y1="258" x2="320" y2="258" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="250" y="246" class="d" text-anchor="middle">Ø10 cap seat, 1.5 deep</text>
+  <path class="dim" d="M90,288 L108,288 M90,400 L108,400"/>
+  <line class="dim" x1="99" y1="288" x2="99" y2="400" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text transform="translate(86,344) rotate(-90)" class="d" text-anchor="middle">8 mm cup height</text>
+  <!-- leaders -->
+  <polyline class="lead" points="318,296 400,266 430,266"/>
+  <text x="436" y="262" class="t">cap Ø9.7 x 1.5,</text>
+  <text x="436" y="278" class="t">press fit, flush with rim</text>
+  <polyline class="lead" points="300,322 400,322 430,322"/>
+  <text x="436" y="318" class="t">90° countersink</text>
+  <text x="436" y="334" class="t">for the Ø8 screw head</text>
+  <polyline class="lead" points="281.5,374 400,384 430,384"/>
+  <text x="436" y="380" class="t">Ø4.5 clear hole</text>
+  <text x="436" y="396" class="t">(screw turns freely)</text>
+  <text x="250" y="478" class="d" text-anchor="middle">Wall 4 mm at the rim, 4.75 mm of floor under the cone</text>
+
+  <!-- 2. Top views -->
+  <text x="600" y="100" class="h">2 · Top views: round and rectangular</text>
+  <!-- round -->
+  <circle cx="700" cy="200" r="72" class="cup"/>
+  <circle cx="700" cy="200" r="40" fill="#e8913a" fill-opacity="0.35" stroke="#8a4b0f" stroke-width="1.2"/>
+  <circle cx="700" cy="200" r="32" fill="none" stroke="#2c3e50" stroke-dasharray="4 3"/>
+  <circle cx="700" cy="200" r="18" fill="#fff" stroke="#2c3e50" stroke-width="1.4"/>
+  <text x="700" y="300" class="t" text-anchor="middle">round, Ø18</text>
+  <!-- rectangular -->
+  <rect x="800" y="128" width="272" height="144" rx="26" class="cup"/>
+  <g>
+    <circle cx="872" cy="200" r="40" fill="#e8913a" fill-opacity="0.35" stroke="#8a4b0f" stroke-width="1.2"/>
+    <circle cx="872" cy="200" r="32" fill="none" stroke="#2c3e50" stroke-dasharray="4 3"/>
+    <circle cx="872" cy="200" r="18" fill="#fff" stroke="#2c3e50" stroke-width="1.4"/>
+    <circle cx="1000" cy="200" r="40" fill="#e8913a" fill-opacity="0.35" stroke="#8a4b0f" stroke-width="1.2"/>
+    <circle cx="1000" cy="200" r="32" fill="none" stroke="#2c3e50" stroke-dasharray="4 3"/>
+    <circle cx="1000" cy="200" r="18" fill="#fff" stroke="#2c3e50" stroke-width="1.4"/>
+  </g>
+  <path class="dim" d="M872,284 L872,296 M1000,284 L1000,296"/>
+  <line class="dim" x1="872" y1="290" x2="1000" y2="290" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="936" y="314" class="t" text-anchor="middle">rectangular, 34 x 18, 2 screws 16 apart (1 screw also possible)</text>
+  <text x="600" y="340" class="d">Orange = where the cap goes. Dashed circle = screw head cone. White = clear hole.</text>
+
+  <!-- 3. Cap and presets -->
+  <text x="20" y="520" class="h">3 · The cap</text>
+  <rect class="cap" x="102" y="560" width="136" height="21"/>
+  <text x="170" y="606" class="t" text-anchor="middle">Ø9.7 x 1.5 mm</text>
+  <text x="170" y="623" class="d" text-anchor="middle">0.15 mm clearance per side</text>
+  <circle cx="400" cy="574" r="39" class="cap"/>
+  <text x="400" y="632" class="d" text-anchor="middle">top view</text>
+  <text x="20" y="662" class="t">Printed flat side down. Pushed in with a thumb, it ends flush with the rim.</text>
+
+  <text x="20" y="706" class="h">Screw presets (Customizer list)</text>
+  <text x="20" y="730" class="t">3 x 14 mm: head Ø6 · cup Ø16 · cap seat Ø8 · hole Ø3.5</text>
+  <text x="20" y="750" class="t">4 x 14 mm: head Ø8 · cup Ø18 · cap seat Ø10 · hole Ø4.5</text>
+  <text x="20" y="770" class="t">Cup height 8 mm by default, adjustable.</text>
+
+  <!-- 4. Installed, side view -->
+  <text x="560" y="372" class="h">4 · Installed in the cabinet (side view, cut along the screw axis)</text>
+  <!-- cabinet side panel -->
+  <polygon points="560,400 700,400 700,860 560,860 568,830 556,800 568,770 556,740 568,710 556,680 568,650 556,620 568,590 556,560 568,530 556,500 568,470 556,440 568,420" fill="url(#wood)" stroke="#8a7a58" stroke-width="1.2"/>
+  <text transform="translate(596,640) rotate(-90)" class="t halo" text-anchor="middle">cabinet side panel, 15–18 mm</text>
+  <!-- cup (sectioned, axis horizontal) -->
+  <path class="cup" d="M700,560 L780,560 L780,600 L765,600 L765,610 L745,630 L700,630 Z"/>
+  <path class="cup" d="M700,740 L780,740 L780,700 L765,700 L765,690 L745,670 L700,670 Z"/>
+  <rect class="cap" x="765" y="601" width="15" height="98"/>
+  <!-- screw -->
+  <polygon points="765,610 765,690 745,670 640,670 625,650 640,630 745,630" fill="#8e8e8e" stroke="#333" stroke-width="1.2"/>
+  <g stroke="#333" stroke-width="1">
+    <line x1="660" y1="630" x2="668" y2="670"/><line x1="676" y1="630" x2="684" y2="670"/>
+    <line x1="692" y1="630" x2="700" y2="670"/><line x1="708" y1="630" x2="716" y2="670"/>
+    <line x1="724" y1="630" x2="732" y2="670"/>
+  </g>
+  <!-- shelf -->
+  <rect x="706" y="520" width="414" height="40" fill="#d8b878" stroke="#7a5c20" stroke-width="1.4"/>
+  <text x="913" y="545" class="t" text-anchor="middle">shelf</text>
+  <!-- load arrows -->
+  <g stroke="#c0392b" stroke-width="2.2">
+    <line x1="820" y1="462" x2="820" y2="514" marker-end="url(#load)"/>
+    <line x1="913" y1="462" x2="913" y2="514" marker-end="url(#load)"/>
+    <line x1="1006" y1="462" x2="1006" y2="514" marker-end="url(#load)"/>
+  </g>
+  <text x="913" y="452" class="t" text-anchor="middle" fill="#c0392b" style="fill:#c0392b">weight of shelf + contents</text>
+  <!-- dims -->
+  <path class="dim" d="M625,694 L625,716 M700,694 L700,716"/>
+  <line class="dim" x1="625" y1="705" x2="700" y2="705" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="662" y="738" class="t halo" text-anchor="middle">7.5 mm bite</text>
+  <path class="dim" d="M700,746 L700,770 M780,746 L780,770"/>
+  <line class="dim" x1="700" y1="758" x2="780" y2="758" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="740" y="786" class="t" text-anchor="middle">8 mm</text>
+  <polyline class="lead" points="772,650 840,650 860,650"/>
+  <text x="866" y="646" class="t">cap hides the screw head</text>
+  <text x="866" y="662" class="d">head top sits 1.5 mm below the rim</text>
+
+  <text x="720" y="822" class="t">Load path: shelf → cup wall → panel. The screw only keeps the cup on the wall.</text>
+  <text x="720" y="842" class="t">Round cup: line contact with the shelf. Rectangular, long side horizontal: flat contact.</text>
+  <text x="720" y="862" class="d">Bite = screw length − (cup height − cap thickness) = 14 − (8 − 1.5) = 7.5 mm</text>
+</svg>
