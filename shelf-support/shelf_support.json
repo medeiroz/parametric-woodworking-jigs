@@ -3,9 +3,10 @@
     "parameterSets": {
         "Round 3x14": {
             "cap_thickness": "1.5",
-            "cup_height": "8",
+            "cup_height": "7",
             "fit_clearance": "0.15",
             "part": "all",
+            "wall": "2.5",
             "screw": "3x14",
             "screw_spacing": "16",
             "screws": "1",
@@ -13,9 +14,10 @@
         },
         "Round 4x14": {
             "cap_thickness": "1.5",
-            "cup_height": "8",
+            "cup_height": "7",
             "fit_clearance": "0.15",
             "part": "all",
+            "wall": "2.5",
             "screw": "4x14",
             "screw_spacing": "16",
             "screws": "1",
@@ -23,9 +25,10 @@
         },
         "Rectangular 3x14, 2 screws": {
             "cap_thickness": "1.5",
-            "cup_height": "8",
+            "cup_height": "7",
             "fit_clearance": "0.15",
             "part": "all",
+            "wall": "2.5",
             "screw": "3x14",
             "screw_spacing": "16",
             "screws": "2",
@@ -33,9 +36,10 @@
         },
         "Rectangular 4x14, 2 screws": {
             "cap_thickness": "1.5",
-            "cup_height": "8",
+            "cup_height": "7",
             "fit_clearance": "0.15",
             "part": "all",
+            "wall": "2.5",
             "screw": "4x14",
             "screw_spacing": "16",
             "screws": "2",

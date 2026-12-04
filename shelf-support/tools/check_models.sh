@@ -60,16 +60,16 @@ must_fail() {
   fi
 }
 
-check "round 4x14"              "18 18 8"   -D 'part="cup"' -D 'shape="round"' -D 'screw="4x14"'
-check "round 3x14"              "16 16 8"   -D 'part="cup"' -D 'shape="round"' -D 'screw="3x14"'
-check "rect 4x14, 2 screws"     "34 18 8"   -D 'part="cup"' -D 'shape="rectangular"' -D 'screw="4x14"' -D screws=2
-check "rect 4x14, 1 screw"      "18 18 8"   -D 'part="cup"' -D 'shape="rectangular"' -D 'screw="4x14"' -D screws=1
-check "rect 3x14, 2 screws"     "32 16 8"   -D 'part="cup"' -D 'shape="rectangular"' -D 'screw="3x14"' -D screws=2
+check "round 4x14"              "15 15 7"   -D 'part="cup"' -D 'shape="round"' -D 'screw="4x14"'
+check "round 3x14"              "13 13 7"   -D 'part="cup"' -D 'shape="round"' -D 'screw="3x14"'
+check "rect 4x14, 2 screws"     "31 15 7"   -D 'part="cup"' -D 'shape="rectangular"' -D 'screw="4x14"' -D screws=2
+check "rect 4x14, 1 screw"      "15 15 7"   -D 'part="cup"' -D 'shape="rectangular"' -D 'screw="4x14"' -D screws=1
+check "rect 3x14, 2 screws"     "29 13 7"   -D 'part="cup"' -D 'shape="rectangular"' -D 'screw="3x14"' -D screws=2
 check "cap 4x14"                "9.7 9.7 1.5" -D 'part="cap"' -D 'shape="round"' -D 'screw="4x14"'
 check "cap 3x14"                "7.7 7.7 1.5" -D 'part="cap"' -D 'shape="round"' -D 'screw="3x14"'
 check "cap, zero clearance"     "10 10 1.5" -D 'part="cap"' -D 'screw="4x14"' -D fit_clearance=0
 check "caps for 2 screws"       "25.7 9.7 1.5" -D 'part="cap"' -D 'shape="rectangular"' -D 'screw="4x14"' -D screws=2
-check "all, round"              "18 31.7 8" -D 'part="all"' -D 'shape="round"' -D 'screw="4x14"'
+check "all, round"              "15 28.7 7" -D 'part="all"' -D 'shape="round"' -D 'screw="4x14"'
 must_fail "cup too tall"        -D 'part="cup"' -D cup_height=14
 
 rm -rf "$OUT"

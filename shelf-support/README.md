@@ -39,26 +39,27 @@ openscad -o shelf_support.stl --export-format binstl \
 | `screw` | `"4x14"` | Countersunk screw: `3x14` or `4x14` (diameter x length, mm) |
 | `screws` | `2` | Screws per cup, rectangular only (1 or 2) |
 | `screw_spacing` | `16` | Distance between the two screws |
-| `cup_height` | `8` | Height of the cup |
+| `cup_height` | `7` | Height of the cup |
 | `cap_thickness` | `1.5` | Cap thickness; the screw head sits this far below the rim |
+| `wall` | `2.5` | Wall around the cap seat; sets the outside size |
 | `fit_clearance` | `0.15` | Clearance between the cap and its seat, each side |
 
 The screw sets the other sizes:
 
 | Screw | Head | Clear hole | Cap seat | Round cup |
 |---|---|---|---|---|
-| 3 x 14 | Ø6 | Ø3.5 | Ø8 | Ø16 |
-| 4 x 14 | Ø8 | Ø4.5 | Ø10 | Ø18 |
+| 3 x 14 | Ø6 | Ø3.5 | Ø8 | Ø13 |
+| 4 x 14 | Ø8 | Ø4.5 | Ø10 | Ø15 |
 
 The rectangular cup is as wide as the round one and
-`(screws - 1) x screw_spacing + diameter` long (34 mm for two 4 x 14 screws).
+`(screws - 1) x screw_spacing + diameter` long (31 mm for two 4 x 14 screws).
 
 ## How far the screw bites
 
 The head sits one cap thickness below the rim, so the screw goes into the panel by
 
 ```
-bite = screw length - (cup height - cap thickness)   # 14 - (8 - 1.5) = 7.5 mm
+bite = screw length - (cup height - cap thickness)   # 14 - (7 - 1.5) = 8.5 mm
 ```
 
 A taller cup leaves less screw in the panel. The model stops with an error if the bite

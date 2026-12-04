@@ -20,9 +20,11 @@ screws = 2; // [1:1:2]
 // Distance between screws (rectangular with 2 screws)
 screw_spacing = 16; // [12:0.5:30]
 // Height of the cup. The screw bites (screw length - height + cap thickness) into the panel
-cup_height = 8; // [5:0.5:20]
+cup_height = 7; // [5:0.5:20]
 
 /* [Advanced] */
+// Wall around the cap seat
+wall = 2.5; // [1.5:0.1:5]
 // Thickness of the cap; the screw head sits this far below the rim
 cap_thickness = 1.5; // [1:0.1:3]
 // Clearance between the cap and its seat, on each side
@@ -38,7 +40,7 @@ head_d = screw == "3x14" ? 6 : 8;
 hole_d = screw == "3x14" ? 3.5 : 4.5;
 
 seat_d = head_d + 2;                 // cap seat
-outer_d = head_d + 10;               // 4 mm wall around the seat
+outer_d = seat_d + 2 * wall;         // wall around the seat
 cap_d = seat_d - 2 * fit_clearance;
 cone_depth = (head_d - hole_d) / 2;  // 90 degree countersink
 corner_r = outer_d / 3;
