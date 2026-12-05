@@ -7,6 +7,8 @@ Single self-contained file, no external libraries. All dimensions in millimetres
 It follows the common white "round shelf support with screw" sold in 12-packs, with a
 choice of screw, a rectangular version and a cap.
 
+![Round and rectangular cups with their caps](makerworld/images/cover_4x3.png)
+
 ## Pieces
 
 | Piece | Description |
@@ -30,21 +32,45 @@ openscad -o shelf_support.stl --export-format binstl \
   shelf_support.scad
 ```
 
+![The shelves rest on the cups](makerworld/images/in_use.png)
+
+![Exploded: panel, cup, screw and cap](makerworld/images/exploded.png)
+
+![Section: the screw sits in the countersink and the cap ends flush](makerworld/images/section.png)
+
 ## Parameters
+
+Customizer shows these:
 
 | Parameter | Default | Description |
 |---|---|---|
 | `part` | `"all"` | `all` (cup + caps), `cup` or `cap` |
 | `shape` | `"round"` | `round` or `rectangular` |
 | `screw` | `"4x14"` | Countersunk screw: `3x14` or `4x14` (diameter x length, mm) |
-| `screws` | `2` | Screws per cup, rectangular only (1 or 2) |
-| `screw_spacing` | `16` | Distance between the two screws |
+
+Under `Rectangular only` (ignored when the shape is round):
+
+| Parameter | Default | Description |
+|---|---|---|
+| `screws` | `2` | Screws per cup (1 or 2) |
+| `screw_spacing` | `16` | Distance between the two screws (e.g. 32 for the 32 mm furniture system) |
+
+Under `Advanced`:
+
+| Parameter | Default | Description |
+|---|---|---|
+| `fit_clearance` | `0.025` | Clearance between the cap and its seat, each side. Tuned on a 0.4 mm nozzle printer; raise it if the cap is tight |
+| `wall` | `2.5` | Wall around the cap seat; sets the outside size |
+
+Tuned values that are not in the Customizer (override them with `-D` if you need to):
+
+| Parameter | Default | Description |
+|---|---|---|
+| `head_clearance` | `1` | Extra width of the countersink over the nominal screw head; the cap seat follows |
 | `cup_height` | `7` | Height of the cup |
 | `cap_thickness` | `1.5` | Cap thickness; the screw head sits this far below the rim |
-| `wall` | `2.5` | Wall around the cap seat; sets the outside size |
-| `fit_clearance` | `0.025` | Clearance between the cap and its seat, each side |
 
-The screw sets the other sizes:
+The screw sets the other sizes (with the default `head_clearance` of 1):
 
 | Screw | Head | Clear hole | Cap seat | Round cup |
 |---|---|---|---|---|
@@ -53,6 +79,8 @@ The screw sets the other sizes:
 
 The rectangular cup is as wide as the round one and
 `(screws - 1) x screw_spacing + diameter` long (31 mm for two 4 x 14 screws).
+
+![The four size combinations](makerworld/images/sizes.png)
 
 ## How far the screw bites
 

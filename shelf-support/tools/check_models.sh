@@ -70,6 +70,10 @@ check "cap 3x14"                "7.95 7.95 1.5" -D 'part="cap"' -D 'shape="round
 check "cap, zero clearance"     "10 10 1.5" -D 'part="cap"' -D 'screw="4x14"' -D fit_clearance=0
 check "caps for 2 screws"       "25.95 9.95 1.5" -D 'part="cap"' -D 'shape="rectangular"' -D 'screw="4x14"' -D screws=2
 check "all, round"              "15 28.95 7" -D 'part="all"' -D 'shape="round"' -D 'screw="4x14"'
+check "round, countersink +0"   "14 14 7"   -D 'part="cup"' -D 'shape="round"' -D 'screw="4x14"' -D head_clearance=0
+check "round, countersink +2"   "16 16 7"   -D 'part="cup"' -D 'shape="round"' -D 'screw="4x14"' -D head_clearance=2
+check "cap, countersink +2"     "10.95 10.95 1.5" -D 'part="cap"' -D 'screw="4x14"' -D head_clearance=2
+must_fail "countersink too deep" -D 'part="cup"' -D head_clearance=4
 SCAD=cap_fit_test.scad check "cap fit test 4x14"  "65.9 10 1.5" -D 'screw="4x14"'
 SCAD=shelf_support.scad
 must_fail "cup too tall"        -D 'part="cup"' -D cup_height=14

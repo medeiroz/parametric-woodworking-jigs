@@ -15,34 +15,41 @@ part = "all"; // [all:Cup + cap(s), cup:Cup, cap:Cap(s)]
 shape = "round"; // [round:Round, rectangular:Rectangular]
 // Countersunk screw (diameter x length, in mm)
 screw = "4x14"; // [3x14:3 x 14 mm, 4x14:4 x 14 mm]
-// Screws per cup (rectangular only)
-screws = 2; // [1:1:2]
-// Distance between screws (rectangular with 2 screws)
-screw_spacing = 16; // [12:0.5:30]
-// Height of the cup. The screw bites (screw length - height + cap thickness) into the panel
-cup_height = 7; // [5:0.5:20]
 
 /* [Advanced] */
-// Wall around the cap seat
-wall = 2.5; // [1.5:0.1:5]
-// Thickness of the cap; the screw head sits this far below the rim
-cap_thickness = 1.5; // [1:0.1:3]
-// Clearance between the cap and its seat, on each side
+// Clearance between the cap and its seat, on each side. Tuned on a 0.4 mm nozzle printer; raise it if the cap is tight
 fit_clearance = 0.025; // [0:0.025:0.5]
+// Wall around the cap seat; sets the outside size
+wall = 2.5; // [1.5:0.1:5]
+
+/* [Rectangular only] */
+// Screws per cup. Ignored when the shape is round
+screws = 2; // [1:1:2]
+// Distance between the two screws, e.g. 32 for the 32 mm furniture system. Ignored when round or with 1 screw
+screw_spacing = 16; // [12:0.5:40]
 
 /* [Hidden] */
 $fn = 96;
 eps = 0.01;
+
+// Tuned values, kept out of the Customizer on purpose (override them with -D if needed):
+// Extra width of the countersink over the nominal screw head
+head_clearance = 1;
+// Height of the cup. The screw bites (screw length - height + cap thickness) into the panel
+cup_height = 7;
+// Thickness of the cap; the screw head sits this far below the rim
+cap_thickness = 1.5;
 
 // Screw table: countersunk head diameter and clear hole diameter
 screw_length = 14;
 head_d = screw == "3x14" ? 6 : 8;
 hole_d = screw == "3x14" ? 3.5 : 4.5;
 
-seat_d = head_d + 2;                 // cap seat
+sink_d = head_d + head_clearance;      // countersink width at the cap plane
+seat_d = sink_d + 1;                 // cap seat
 outer_d = seat_d + 2 * wall;         // wall around the seat
 cap_d = seat_d - 2 * fit_clearance;
-cone_depth = (head_d - hole_d) / 2;  // 90 degree countersink
+cone_depth = (sink_d - hole_d) / 2;  // 90 degree countersink
 corner_r = outer_d / 3;
 gap_to_cap = 4;                      // between cup and cap in "all"
 
@@ -76,7 +83,7 @@ module cup() {
             translate([0, 0, -eps]) cylinder(d = hole_d, h = cup_height + 2 * eps);
             // countersink for the screw head
             translate([0, 0, cup_height - cap_thickness - cone_depth])
-                cylinder(d1 = hole_d, d2 = head_d, h = cone_depth);
+                cylinder(d1 = hole_d, d2 = sink_d, h = cone_depth);
             // seat for the cap
             translate([0, 0, cup_height - cap_thickness - eps])
                 cylinder(d = seat_d, h = cap_thickness + 2 * eps);
