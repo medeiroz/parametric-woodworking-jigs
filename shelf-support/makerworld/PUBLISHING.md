@@ -1,6 +1,8 @@
 # Publicação no MakerWorld
 Rascunho em 2026-12-05, no padrão de `../../corner-panel-bracket/makerworld/PUBLISHING.md`.
-Enviado ao MakerWorld em 2026-12-05 12:31, status "Verificando" (rascunho 10972213). Os testes
+Enviado ao MakerWorld em 2026-12-05 12:31 e aprovado no mesmo dia:
+https://makerworld.com/en/models/3751904-customizable-shelf-support-with-screw-cap
+(rascunho 10972213). Os testes
 de carga, do retangular e do 3x14 ficaram para depois do envio (ver o checklist).
 ## Arquivos
 | arquivo | uso |
@@ -34,7 +36,7 @@ O `../stl/shelf_support_rectangular_4x14.3mf` é um projeto do Bambu Studio e tr
 O formulário exige ao menos 3 fotos reais. Em 2026-12-05 os originais do app Fotos
 (`IMG_3096` a `IMG_3110`, sem a 3098) foram exportados, reduzidos para 1920 px no lado
 maior e limpos (sem GPS nem outros metadados) com `MAX=1920 tools/clean_photos.sh`. As
-cópias estão em `../photos/`; `../photos/cover.jpg` é a `IMG_3103`.
+cópias estão em `../photos/`; `../photos/cover.jpg` é a `IMG_3105` (capa 4:3 do anúncio; a capa 3:4 é a `IMG_3103`).
 Ordem sugerida para o anúncio:
 | # | Foto | O que mostra |
 |---|---|---|
@@ -75,7 +77,7 @@ git.
 - [x] Licença no MakerWorld: Creative Commons Attribution (CC BY), como nos outros.
 - [x] Publicar: enviado em 2026-12-05 12:31. Categoria "Outros modelos de casas", 11 tags,
       capa 4:3 `IMG_3105`, capa 3:4 `IMG_3103`, 14 fotos reais e 6 renders.
-- [ ] Depois de aprovado, colocar o link no README do projeto e na tabela do
+- [x] Aprovado (2026-12-05): link no README do projeto e na tabela do
       README da raiz (com `photos/cover.jpg`).
 Categoria sugerida: ferragens para móveis (confirmar no formulário).
 ## Texto da publicação

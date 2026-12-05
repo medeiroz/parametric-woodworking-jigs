@@ -7,7 +7,12 @@ Single self-contained file, no external libraries. All dimensions in millimetres
 It follows the common white "round shelf support with screw" sold in 12-packs, with a
 choice of screw, a rectangular version and a cap.
 
-![Round and rectangular cups with their caps](makerworld/images/cover_4x3.png)
+**[Get it on MakerWorld](https://makerworld.com/en/models/3751904-customizable-shelf-support-with-screw-cap)**
+and use the *Customize* button to generate your own sizes in the browser.
+
+![Round and rectangular cups with their caps, printed](photos/cover.jpg)
+
+![Round and rectangular cups with their caps, rendered](makerworld/images/cover_4x3.png)
 
 ## Pieces
 
