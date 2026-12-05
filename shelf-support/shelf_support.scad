@@ -28,7 +28,7 @@ wall = 2.5; // [1.5:0.1:5]
 // Thickness of the cap; the screw head sits this far below the rim
 cap_thickness = 1.5; // [1:0.1:3]
 // Clearance between the cap and its seat, on each side
-fit_clearance = 0.15; // [0:0.05:0.5]
+fit_clearance = 0.025; // [0:0.025:0.5]
 
 /* [Hidden] */
 $fn = 96;

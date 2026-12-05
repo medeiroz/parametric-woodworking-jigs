@@ -42,7 +42,7 @@ openscad -o shelf_support.stl --export-format binstl \
 | `cup_height` | `7` | Height of the cup |
 | `cap_thickness` | `1.5` | Cap thickness; the screw head sits this far below the rim |
 | `wall` | `2.5` | Wall around the cap seat; sets the outside size |
-| `fit_clearance` | `0.15` | Clearance between the cap and its seat, each side |
+| `fit_clearance` | `0.025` | Clearance between the cap and its seat, each side |
 
 The screw sets the other sizes:
 
@@ -71,7 +71,10 @@ would be under 3 mm, and it prints the bite in the OpenSCAD console.
 - 3 to 4 perimeters, PETG or ABS.
 - The shelf touches a round cup along a line; a rectangular cup with its long side
   horizontal gives a flat bearing surface.
-- If the cap is loose or tight, change `fit_clearance`.
+- If the cap is loose or tight, change `fit_clearance`. `cap_fit_test.scad` prints five
+  caps with clearances 0, 0.025, 0.05, 0.075 and 0.1 mm, marked with 1 to 5 engraved
+  dots in that order. Try each in a printed cup and keep the value of the one that
+  presses in snugly.
 
 Printed strength is not verified. Print one, screw it to a panel and load it before
 trusting it with a full shelf.

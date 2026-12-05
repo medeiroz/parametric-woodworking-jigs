@@ -4,7 +4,7 @@
         "Round 3x14": {
             "cap_thickness": "1.5",
             "cup_height": "7",
-            "fit_clearance": "0.15",
+            "fit_clearance": "0.025",
             "part": "all",
             "wall": "2.5",
             "screw": "3x14",
@@ -15,7 +15,7 @@
         "Round 4x14": {
             "cap_thickness": "1.5",
             "cup_height": "7",
-            "fit_clearance": "0.15",
+            "fit_clearance": "0.025",
             "part": "all",
             "wall": "2.5",
             "screw": "4x14",
@@ -26,7 +26,7 @@
         "Rectangular 3x14, 2 screws": {
             "cap_thickness": "1.5",
             "cup_height": "7",
-            "fit_clearance": "0.15",
+            "fit_clearance": "0.025",
             "part": "all",
             "wall": "2.5",
             "screw": "3x14",
@@ -37,7 +37,7 @@
         "Rectangular 4x14, 2 screws": {
             "cap_thickness": "1.5",
             "cup_height": "7",
-            "fit_clearance": "0.15",
+            "fit_clearance": "0.025",
             "part": "all",
             "wall": "2.5",
             "screw": "4x14",
